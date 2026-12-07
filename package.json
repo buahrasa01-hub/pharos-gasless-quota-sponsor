@@ -1,0 +1,19 @@
+{
+  "description": "Custom willPay policy contract (QuotaSponsor) + Preflight Guard CLI for Pharos sponsored transactions (type 0x53) on Atlantic (688689).",
+  "devDependencies": {
+    "solc": "^0.8.28"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "name": "pharos-gasless-quota-sponsor",
+  "private": true,
+  "scripts": {
+    "compile": "node scripts/compile.mjs",
+    "preflight": "node src/preflight.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
